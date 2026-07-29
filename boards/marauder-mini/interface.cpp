@@ -57,11 +57,11 @@ void InputHandler(void) {
     static bool esc_armed = false;
     if (!(millis() - tm > 200 || LongPress)) return;
 
-    bool u = digitalRead(UP_BTN);
-    bool d = digitalRead(DW_BTN);
-    bool r = digitalRead(R_BTN);
-    bool l = digitalRead(L_BTN);
-    bool s = digitalRead(SEL_BTN);
+    bool u = true;
+    bool d = true;
+    bool r = true;
+    bool l = true;
+    bool s = true;
     if (!s || !u || !d || !r || !l) {
         tm = millis();
         if (!wakeUpScreen()) AnyKeyPress = true;
